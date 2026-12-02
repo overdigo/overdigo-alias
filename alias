@@ -20,6 +20,8 @@ alias h='history | grep '
 alias home='cd ~'
 alias ip4='echo -e "\e[1;93m$(wget -qO- ipinfo.io/ip || curl -sL ipinfo.io/ip)\e[0m"'
 alias ip6='echo -e "\e[1;93m$(wget -qO- v6.ipinfo.io/ip || curl -sL v6.ipinfo.io/ip)\e[0m"'
+alias if4='echo -e "\e[1;93m$(wget -qO- -4 ifconfig.me || curl -sL -4 ifconfig.me)\e[0m"'
+alias if6='echo -e "\e[1;93m$(wget -qO- -6 ifconfig.me || curl -sL -6 ifconfig.me)\e[0m"'
 # --- Configuração Base ---
 alias ls='ls --color=auto'   # Comando 'ls' padrão com cores. Essencial.
 # --- Listagens Rápidas ---
