@@ -1,3 +1,4 @@
+# >>> overdigo-alias >>>
 alias ip='ip -c'
 alias c='clear'
 alias cd.....='cd ../../../../'
@@ -101,3 +102,4 @@ export HISTSIZE=10000
 export HISTFILESIZE=20000
 export HISTCONTROL=ignoreboth:erasedups
 export HISTIGNORE="&:ls:ll:la:l:cd:cd -:pwd:export:clear:exit:logout:date:uptime:whoami:history:fc -s:df -h:free -h:top:htop:* --help"
+# <<< overdigo-alias <<<

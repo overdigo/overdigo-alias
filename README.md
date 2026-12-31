@@ -6,24 +6,24 @@ O projeto disponibiliza duas versões:
 
 ## Para usuário com wget
 
-```javascript
-cd /tmp ; wget -O - https://cdn.jsdelivr.net/gh/overdigo/overdigo-alias@master/alias >> ~/.bashrc ; source ~/.bashrc ; cd -
+```bash
+sed -i '/^# >>> overdigo-alias >>>$/,/^# <<< overdigo-alias <<<$/d' ~/.bashrc && wget -qO - https://cdn.jsdelivr.net/gh/overdigo/overdigo-alias@master/alias >> ~/.bashrc && source ~/.bashrc
 ```
 ## Para ROOT com wget
 
-```javascript
-sudo bash -c 'wget -O - https://cdn.jsdelivr.net/gh/overdigo/overdigo-alias@master/alias-root >> /root/.bashrc && source /root/.bashrc'
+```bash
+sudo bash -c 'sed -i "/^# >>> overdigo-alias >>>$/,/^# <<< overdigo-alias <<<$/d" /root/.bashrc && wget -qO - https://cdn.jsdelivr.net/gh/overdigo/overdigo-alias@master/alias-root >> /root/.bashrc && source /root/.bashrc'
 ```
 
 ## Para usuário com curl
 
-```javascript
-cd /tmp && curl -fsSL https://cdn.jsdelivr.net/gh/overdigo/overdigo-alias@master/alias >> ~/.bashrc && source ~/.bashrc && cd -
+```bash
+sed -i '/^# >>> overdigo-alias >>>$/,/^# <<< overdigo-alias <<<$/d' ~/.bashrc && curl -fsSL https://cdn.jsdelivr.net/gh/overdigo/overdigo-alias@master/alias >> ~/.bashrc && source ~/.bashrc
 ```
 ## Para ROOT com curl
 
-```javascript
-sudo bash -c 'curl -fsSL https://cdn.jsdelivr.net/gh/overdigo/overdigo-alias@master/alias-root >> /root/.bashrc && source /root/.bashrc'
+```bash
+sudo bash -c 'sed -i "/^# >>> overdigo-alias >>>$/,/^# <<< overdigo-alias <<<$/d" /root/.bashrc && curl -fsSL https://cdn.jsdelivr.net/gh/overdigo/overdigo-alias@master/alias-root >> /root/.bashrc && source /root/.bashrc'
 ```
 
 ## Atalhos alias para distros baseadas em Debian / Ubuntu
